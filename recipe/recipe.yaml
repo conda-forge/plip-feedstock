@@ -1,6 +1,6 @@
 context:
   name: plip
-  version: "3.0.1"
+  version: "3.0.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 218ca6bc7c6b567c7566546bac5c5366c0374a65160dc5ab000b373d42bb9318
+  sha256: 9e773a6083a8a3aad5cecad324563cd227b94fe668f163c6ff8923df2ce2cfa5
 
 build:
   number: 0
